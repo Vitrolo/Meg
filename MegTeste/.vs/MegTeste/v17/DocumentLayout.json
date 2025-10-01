@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Aluno\\source\\repos\\MegTeste\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E9A6FE6B-531B-4995-B47F-87B1431F8808}|MegTeste\\MegTeste.csproj|c:\\users\\aluno\\source\\repos\\megteste\\megteste\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9A6FE6B-531B-4995-B47F-87B1431F8808}|MegTeste\\MegTeste.csproj|solutionrelative:megteste\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno\\source\\repos\\MegTeste\\MegTeste\\Program.cs",
+              "RelativeDocumentMoniker": "MegTeste\\Program.cs",
+              "ToolTip": "C:\\Users\\Aluno\\source\\repos\\MegTeste\\MegTeste\\Program.cs",
+              "RelativeToolTip": "MegTeste\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T19:41:02.533Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
